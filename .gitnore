@@ -1,0 +1,14 @@
+# Ignore executables
+*.exe
+
+# Ignore libraries
+*.dll
+*.lib
+*.a
+
+# Ignore VS Code local settings
+.vscode/
+
+# Ignore common build folders
+bin/
+obj/
